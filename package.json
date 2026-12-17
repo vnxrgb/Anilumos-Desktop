@@ -41,12 +41,15 @@
       "target": [
         "nsis",
         "portable"
-      ],
-      "artifactName": "AniLumos-Desktop-${version}-${arch}-${target}.${ext}"
+      ]
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "AniLumos-Desktop-${version}-${arch}-setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "AniLumos-Desktop-${version}-${arch}-portable.${ext}"
     }
   }
 }
