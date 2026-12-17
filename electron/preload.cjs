@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('ani',{catalogue:input=>ipcRenderer.invoke('catalogue',input),openLink:url=>ipcRenderer.invoke('open-link',url)});
